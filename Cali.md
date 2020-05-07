@@ -1,1 +1,1 @@
-![](https://github.com/lfch1030/covid19colombia/blob/master/Cali27-Apr-2020.jpg)
+![](https://github.com/lfch1030/covid19colombia/blob/master/Cali.jpg)
